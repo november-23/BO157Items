@@ -14,7 +14,7 @@ namespace BO157Items.Items
         public static void Init()
         {
             var abName = "Intimidation";
-            var abDesc = "Deals 18 fake damage to the Opposing enemy and this party member.";
+            var abDesc = "Pretend to deal 18 \"damage\" to the Opposing enemy and this party member.";
 
             var name = "Imaginary Gun";
             var flav = "\"Shoots imaginary bullets.\"";
