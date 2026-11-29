@@ -36,7 +36,6 @@ namespace BO157Items
 
             TheTideTurner.Init();
             BloodyHacksaw.Init(); // reference
-            ConjoinedFungi.Init(); // reference
             BloodyHands.Init();
             SquirrelBomb.Init();
             Keyhole.Init();
