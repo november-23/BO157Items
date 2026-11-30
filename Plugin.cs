@@ -70,6 +70,14 @@ namespace BO157Items
             EvilRerollItem.Init(); // unthemed
             PetriDish.Init();
             Ringer.Init();
+
+            /*
+             * foggy glasses. shop pool ? coins (implement when i make fog work for partymembers)
+             * at the start of each turn apply 1 fog to self. while in fog repeat performed abilities.
+             * 
+             * idk theming yet. shop pool ? coins
+             * repeat performed abilities. 27% chance to break upon activation.
+             */
         }
 
         public void Start()
