@@ -39,7 +39,7 @@ namespace BO157Items.Effect
 
                 var currenthealth = 0;
                 var maxhealth = 0;
-                var extraabilities = -1;
+                var extraabilities = 0;
                 var theOne = targettedEnemies.MaxBy(x => x.CurrentHealth).RandomElement();
 
                 foreach (var e in targettedEnemies)
