@@ -28,8 +28,10 @@ namespace BO157Items.Effect
                 if(!u.HasUsableItem)
                     continue;
 
-                items.Add(u.HeldItem);
+                var item = u.HeldItem;
+                items.Add(item);
                 u.TryUnequipItem();
+                CombatManager.Instance.AddUIAction(new PlaySpriteJumpUIAction(item.wearableImage, stats.GenerateUnitJumpInformation(u.ID, u.IsUnitCharacter), caster.ID, caster.IsUnitCharacter));
                 exitAmount++;
             }
 
