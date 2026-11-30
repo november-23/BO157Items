@@ -61,7 +61,7 @@ namespace BO157Items
             DiceBullets.Init();
             UnnamedItem5.Init(); // unthemed
             DoomsdayClock.Init();
-            ImaginaryGun.Init();
+            ImaginaryGun.Init(); // move to 157fools as an unlock for wreath
             AbstractSymbols.Init();
             DirtBlock.Init();
             BloodyScales.Init();
@@ -69,7 +69,7 @@ namespace BO157Items
             TinyFactory.Init();
             EvilRerollItem.Init(); // unthemed
             PetriDish.Init();
-            Ringer.Init();
+            Ringer.Init(); // move to 157fools as an unlock for wreath. retheme to killing machine
 
             /*
              * foggy glasses. shop pool ? coins (implement when i make fog work for partymembers)
