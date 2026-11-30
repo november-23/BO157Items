@@ -19,6 +19,7 @@ namespace BO157Items.Items
             var item = NewItem<MultiCustomTriggerEffectWearable>(ID)
                 .SetBasicInformation(name, flav, desc, "BookmarkPlaceholder")
                 .SetPrice(7)
+                .AddItemTypes(ItemType_GameIDs.Fabric.ToString())
                 .AddToShop();
 
             var seDataKey = "SavedStatusEffects".Prefix();

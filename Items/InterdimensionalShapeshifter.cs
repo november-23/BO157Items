@@ -19,7 +19,7 @@ namespace BO157Items.Items
                 .SetBasicInformation(name, flav, desc, "InterdimensionalShapeshifter")
                 .SetPrice(6)
                 .AddToTreasure()
-                .AddItemTypes(ItemType_GameIDs.Magic.ToString())
+                .AddItemTypes(ItemType_GameIDs.Magic.ToString(), ItemType_GameIDs.Face.ToString())
                 .SetStaticModifiers(ModdedDataModifier(new OverworldPassiveDisplayStaticModifier([LocalPassives.ShapeShifter])));
 
             item.triggerEffects = new()

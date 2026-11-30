@@ -18,7 +18,7 @@ namespace BO157Items.Items
                 .SetBasicInformation(name, flav, desc, "BlankPortrait")
                 .SetPrice(0)
                 .AddToTreasure()
-                .AddItemTypes(ItemType_GameIDs.Magic.ToString());
+                .AddItemTypes(ItemType_GameIDs.Face.ToString());
 
             item.SetTriggerEffects(new()
             {

@@ -19,6 +19,7 @@ namespace BO157Items.Items
             var item = NewItem<MultiCustomTriggerEffectWearable>(ID)
                 .SetBasicInformation(name, flav, desc, "AlmightyBranch")
                 .SetPrice(3)
+                .AddItemTypes(ItemType_GameIDs.Magic.ToString())
                 .AddToTreasure();
 
             item.SetStaticModifiers(HealthColorModifier(Pigments.Red));

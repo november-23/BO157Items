@@ -21,6 +21,7 @@ namespace BO157Items.Items
             var item = NewItem<MultiCustomTriggerEffectWearable>(ID)
                 .SetBasicInformation(name, flav, desc, "AbstractSymbols")
                 .SetPrice(13)
+                .AddItemTypes(ItemType_GameIDs.Magic.ToString())
                 .AddToTreasure();
 
             NewStoredValue<UnitStoreData_BasicSO>(DisableSVID);
