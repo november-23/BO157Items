@@ -34,7 +34,7 @@ namespace BO157Items.Items
                     Effects.GenerateEffect(CheckDuplicateEnemiesEffect.Create(), 0, Targeting.Slot_OpponentSides),
 
                     Effects.GenerateEffect(CommonEffects.Animation(Visuals.Equal), 0, Targeting.Slot_OpponentSides, Effects.CheckPreviousEffectCondition(true, 1)),
-                    Effects.GenerateEffect(MergeEnemiesEffect.Create(), 0, Targeting.Slot_OpponentSides, Effects.CheckPreviousEffectCondition(true, 2)),
+                    Effects.GenerateEffect(MergeIntoHighestHealthTargetsEffect.Create(), 0, Targeting.Slot_OpponentSides, Effects.CheckPreviousEffectCondition(true, 2)),
 
                     Effects.GenerateEffect(CommonEffects.Animation(Visuals.Mitosis), 0, Targeting.Slot_OpponentSides, Effects.CheckPreviousEffectCondition(false, 3)),
                     Effects.GenerateEffect(CommonEffects.Damage, dmg, Targeting.Slot_OpponentSides, Effects.CheckPreviousEffectCondition(false, 4)),
