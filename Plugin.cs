@@ -80,6 +80,9 @@ namespace BO157Items
              * 
              * idk theming. cheap shop pool or treasure
              * at the end of each turn inflict 1 frail to all enemies
+             * 
+             * tin foil hat. shop pool 4 coins(?)
+             * this party member has unstable as a passive. all damage taken by this party member is now direct.
              */
         }
 
