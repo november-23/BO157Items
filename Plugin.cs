@@ -77,6 +77,8 @@ namespace BO157Items
              * 
              * idk theming yet. shop pool ? coins
              * repeat performed abilities. 27% chance to break upon activation.
+             * OR
+             * upon performing an ability, perform a random ability. 27% chance to break upon activation.
              * 
              * idk theming. cheap shop pool or treasure
              * at the end of each turn inflict 1 frail to all enemies
