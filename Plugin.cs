@@ -61,7 +61,7 @@ namespace BO157Items
             DiceBullets.Init();
             UnnamedItem5.Init(); // unthemed
             DoomsdayClock.Init();
-            ImaginaryGun.Init(); // move to 157fools as an unlock for wreath
+            ImaginaryGun.Init(); // moved to 157fools. remove.
             AbstractSymbols.Init();
             DirtBlock.Init();
             BloodyScales.Init();
@@ -69,7 +69,7 @@ namespace BO157Items
             TinyFactory.Init();
             EvilRerollItem.Init(); // unthemed
             PetriDish.Init();
-            Ringer.Init(); // move to 157fools as an unlock for wreath. retheme to killing machine
+            Ringer.Init(); // moved to 157fools. remove.
 
             /*
              * foggy glasses. shop pool ? coins (implement when i make fog work for partymembers)
@@ -77,6 +77,9 @@ namespace BO157Items
              * 
              * idk theming yet. shop pool ? coins
              * repeat performed abilities. 27% chance to break upon activation.
+             * 
+             * idk theming. cheap shop pool or treasure
+             * at the end of each turn inflict 1 frail to all enemies
              */
         }
 
